@@ -56,12 +56,12 @@ window.STREETS = [
     "ar": "شارع الإلكترا"
   },
   "meaning": {
-    "en": "The 19th-century ruler called Zayed the Great",
-    "ar": "حاكم القرن التاسع عشر الملقّب بزايد الكبير"
+    "ar": "حاكم القرن التاسع عشر الملقّب بزايد الكبير",
+    "en": "The 19th-century ruler called Zayed the Great"
   },
   "story": {
-    "en": "The street is named after Sheikh Zayed bin Khalifa Al Nahyan (1855–1909), known as Zayed the Great, who ruled Abu Dhabi from 1855 to 1909. He was the great-grandfather of Sheikh Zayed bin Sultan Al Nahyan.",
-    "ar": "سُمّي الشارع باسم الشيخ زايد بن خليفة آل نهيان (1855–1909)، المعروف بـ«زايد الكبير»، الذي حكم أبوظبي بين 1855 و1909، وهو الجدّ الأكبر للشيخ زايد بن سلطان آل نهيان."
+    "ar": "سُمّي الشارع باسم الشيخ زايد بن خليفة آل نهيان (1855–1909)، المعروف بـ«زايد الكبير»، الذي حكم أبوظبي بين 1855 و1909. وهو الجدّ الأكبر للشيخ زايد بن سلطان آل نهيان.",
+    "en": "The street is named after Sheikh Zayed bin Khalifa Al Nahyan (1855–1909), known as Zayed the Great, who ruled Abu Dhabi from 1855 to 1909. He was the great-grandfather of Sheikh Zayed bin Sultan Al Nahyan."
   },
   "refs": [
     {
@@ -71,20 +71,26 @@ window.STREETS = [
   ]
 },
   {
-    id: "al-najda-street",
-    emirate: "abu-dhabi",
-    category: "place",
-    origin: "account",
-    ar: "شارع النجدة",
-    en: "Al Najda Street",
-    translit: "Shāriʿ an-Najda",
-    now: { en: "Sheikha Fatima bint Mubarak Street", ar: "شارع الشيخة فاطمة بنت مبارك" },
-    meaning: { en: "Rescue — after the civil defence station", ar: "الإنقاذ — نسبة إلى محطة النجدة" },
-    story: {
-      en: "The street is officially named Sheikha Fatima bint Mubarak Street, but generations of Abu Dhabi residents know it as Al Najda — from al-najda, 'rescue' — after the main fire and rescue station that stood on it. The passage of ambulances and fire engines made the name a familiar daily landmark, and the street is one of the capital's oldest commercial ones.",
-      ar: "يُعرف الشارع رسمياً باسم شارع الشيخة فاطمة بنت مبارك، لكن أجيالاً من سكان أبوظبي تعرفه بـ«النجدة»، نسبة إلى محطة الإطفاء والإنقاذ الرئيسية التي كانت تقع فيه. وقد ارتبط الاسم في أذهان الناس بمرور سيارات الإسعاف والإطفاء، فصار علامة استدلالية يومية، وهو من أقدم شوارع العاصمة التجارية."
-    }
+  "id": "al-najda-street",
+  "emirate": "abu-dhabi",
+  "category": "place",
+  "origin": "account",
+  "ar": "شارع النجدة",
+  "en": "Al Najda Street",
+  "translit": "Shāriʿ an-Najda",
+  "now": {
+    "en": "Sheikha Fatima bint Mubarak Street",
+    "ar": "شارع الشيخة فاطمة بنت مبارك"
   },
+  "meaning": {
+    "ar": "الإنقاذ — نسبة إلى محطة النجدة",
+    "en": "Rescue — after the civil defence station"
+  },
+  "story": {
+    "ar": "يُعرف الشارع رسمياً باسم شارع الشيخة فاطمة بنت مبارك، لكن أجيالاً من سكان أبوظبي تعرفه بـ«النجدة»، نسبة إلى محطة الإطفاء والإنقاذ الرئيسية التي كانت تقع فيه. وقد ارتبط الاسم في أذهان الناس بمرور سيارات الإسعاف والإطفاء، فصار معلماً مألوفاً في حياتهم اليومية، وهو من أقدم الشوارع التجارية في العاصمة.",
+    "en": "The street is officially named Sheikha Fatima bint Mubarak Street, but generations of Abu Dhabi residents know it as Al Najda — from al-najda, 'rescue' — after the main fire and rescue station that stood on it. The passage of ambulances and fire engines made the name a familiar daily landmark, and the street is one of the capital's oldest commercial ones."
+  }
+},
   {
   "id": "muroor-road",
   "emirate": "abu-dhabi",
@@ -249,12 +255,12 @@ window.STREETS = [
   "en": "Al Maktoum Road",
   "translit": "Shāriʿ Āl Maktūm",
   "meaning": {
-    "en": "Dubai's ruling family",
-    "ar": "أسرة دبي الحاكمة"
+    "ar": "أسرة دبي الحاكمة",
+    "en": "Dubai's ruling family"
   },
   "story": {
-    "en": "Named for the Al Maktoum family, rulers of Dubai since 1833. The street is named after the ruling family rather than an individual; the 'Al' in the name marks the house.",
-    "ar": "سُمّي باسم آل مكتوم، حكّام دبي منذ 1833. سُمّي الشارع باسم الأسرة الحاكمة لا باسم فرد، و«آل» في الاسم تدلّ على البيت."
+    "ar": "سُمّي الشارع باسم آل مكتوم، حكّام دبي منذ 1833. فهو اسم الأسرة الحاكمة لا اسم فرد، و«آل» فيه تدلّ على البيت.",
+    "en": "Named for the Al Maktoum family, rulers of Dubai since 1833. The street is named after the ruling family rather than an individual; the 'Al' in the name marks the house."
   },
   "refs": [
     {
@@ -298,19 +304,22 @@ window.STREETS = [
   }
 },
   {
-    id: "al-rigga-road",
-    emirate: "dubai",
-    category: "word",
-    origin: "account",
-    ar: "شارع الرقة",
-    en: "Al Rigga Road",
-    translit: "Shāriʿ ar-Riqqa",
-    meaning: { en: "Raised ground where water recedes", ar: "أرض مرتفعة ينحسر عنها الماء" },
-    story: {
-      en: "The street is named after the Al Rigga area. In Arabic, and in the local dialect, al-riqqa describes raised ground — or land that water drains away from, leaving its hard white surface exposed. The area was in the past a place the people of Dubai frequented.",
-      ar: "سُمّي الشارع بهذا الاسم نسبة إلى منطقة الرقة. والرقة في العربية وفي اللهجة المحلية تشير إلى الأرض المرتفعة، أو المكان الذي ينحسر عنه الماء فتظهر أرضه البيضاء الصلبة. وكانت المنطقة قديماً مكاناً يرتاده أهالي دبي."
-    }
+  "id": "al-rigga-road",
+  "emirate": "dubai",
+  "category": "word",
+  "origin": "account",
+  "ar": "شارع الرقة",
+  "en": "Al Rigga Road",
+  "translit": "Shāriʿ ar-Riqqa",
+  "meaning": {
+    "ar": "أرض مرتفعة ينحسر عنها الماء",
+    "en": "Raised ground where water recedes"
   },
+  "story": {
+    "ar": "سُمّي الشارع باسم منطقة الرقة. والرقة في العربية واللهجة المحلية تشير إلى الأرض المرتفعة، أو المكان الذي ينحسر عنه الماء فتظهر أرضه البيضاء الصلبة. وكانت المنطقة قديماً مكاناً يرتاده أهالي دبي.",
+    "en": "The street is named after the Al Rigga area. In Arabic, and in the local dialect, al-riqqa describes raised ground — or land that water drains away from, leaving its hard white surface exposed. The area was in the past a place the people of Dubai frequented."
+  }
+},
   {
     
     route: "E 66",
@@ -391,8 +400,8 @@ window.STREETS = [
     "en": "unity — parts joined into one"
   },
   "story": {
-    "en": "Wahda means unity — one of the words the young federation leaned on hardest. Sharjah's Al Wahda Street is one of its busiest, crossing the city from the creek side toward the industrial districts, lined with businesses that arrived as the emirate grew.",
-    "ar": "«الوحدة» من الكلمات التي استندت إليها الدولة الفتية كثيراً. وشارع الوحدة من أنشط شوارع الشارقة، يقطع المدينة من جهة الخور نحو الأحياء الصناعية، وتصطفّ على جانبيه أعمال نمت مع نمو الإمارة."
+    "ar": "«الوحدة» من الكلمات التي استندت إليها الدولة الفتية أكثر من غيرها. وشارع الوحدة من أنشط شوارع الشارقة، يقطع المدينة من جهة الخور نحو الأحياء الصناعية، وتنتشر على جانبيه محالّ ومؤسسات واكبت نموّ الإمارة.",
+    "en": "Wahda means unity — one of the words the young federation leaned on hardest. Sharjah's Al Wahda Street is one of its busiest, crossing the city from the creek side toward the industrial districts, lined with businesses that arrived as the emirate grew."
   }
 },
   {
@@ -404,12 +413,12 @@ window.STREETS = [
   "en": "Buhairah Corniche",
   "translit": "Shāriʿ al-Buḥayra",
   "meaning": {
-    "en": "The little lake / lagoon",
-    "ar": "البحيرة (تصغير البحر)"
+    "ar": "البحيرة: تصغير البحر، أي البحر الصغير",
+    "en": "Al Buhairah: the diminutive of 'sea', meaning the little sea"
   },
   "story": {
-    "en": "Buhairah is the diminutive of bahr, 'sea' — so, a little sea: the lagoon around which Sharjah's heart was built. The corniche that rings it is where the city takes its evening walk, and the name shows how Arabic builds places with a single grammatical gesture.",
-    "ar": "«البحيرة» تصغير «البحر»، أي البحر الصغير: الخور الذي بُني حوله قلب الشارقة. والكورنيش الذي يطوّقها هو ممشى المدينة في المساء، والاسم يبيّن كيف تبني العربية أسماء الأماكن بحركة صرفية واحدة."
+    "ar": "«البحيرة» تصغير «البحر»، أي البحر الصغير: الخور الذي بُني حوله قلب الشارقة. والكورنيش الذي يطوّقها هو ممشى المدينة في المساء، والاسم يبيّن كيف تبني العربية أسماء الأماكن بصيغة صرفية واحدة.",
+    "en": "Buhairah is the diminutive of bahr, 'sea' — so, a little sea: the lagoon around which Sharjah's heart was built. The corniche that rings it is where the city takes its evening walk, and the name shows how Arabic builds place names with a single morphological pattern."
   }
 },
   {
@@ -463,12 +472,12 @@ window.STREETS = [
   "en": "Sheikh Ammar bin Humaid Street",
   "translit": "Shāriʿ ash-Shaykh ʿAmmār bin Ḥumayd",
   "meaning": {
-    "en": "Crown Prince of Ajman",
-    "ar": "ولي عهد عجمان"
+    "ar": "ولي عهد عجمان",
+    "en": "Crown Prince of Ajman"
   },
   "story": {
-    "en": "The street is named after Sheikh Ammar bin Humaid Al Nuaimi, Crown Prince of Ajman, of the same ruling family as the street above.",
-    "ar": "سُمّي الشارع باسم الشيخ عمار بن حميد النعيمي، ولي عهد عجمان، من الأسرة الحاكمة نفسها."
+    "ar": "سُمّي الشارع باسم الشيخ عمار بن حميد النعيمي، ولي عهد عجمان، من الأسرة الحاكمة نفسها التي ينتمي إليها الشيخ راشد بن حميد.",
+    "en": "The street is named after Sheikh Ammar bin Humaid Al Nuaimi, Crown Prince of Ajman, of the same ruling family as the street above."
   },
   "refs": [
     {
@@ -5866,18 +5875,23 @@ window.STREETS = [
   "id": "um-waraqah-bint-abdullah-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع أم وَرَقة بنت عبدالله",
   "en": "Um Waraqah Bint Abdullah Street",
   "meaning": {
-    "en": "Identity not established",
-    "ar": "الهوية غير محددة"
+    "ar": "صحابية عُرفت بالشهيدة",
+    "en": "A female companion known as al Shahidah"
   },
   "story": {
-    "en": "No published source was found identifying who Um Waraqah Bint Abdullah — the name this street carries — was.",
-    "ar": "لم يُعثر على مصدر منشور يحدد من هو «ام ورقه بنت عبدالله» الذي يحمل الشارع اسمه."
+    "ar": "أم ورقة بنت عبد الله بن الحارث الأنصارية، ويقال لها أم ورقة بنت نوفل، صحابية أسلمت وبايعت النبي محمد ﷺ، وكانت تجمع القرآن، واستأذنته في الخروج معه إلى بدر لمداوة الجرحى وتمريض المرضى، فسماها الشهيدة.",
+    "en": "Umm Waraqah bint Abdullah ibn al Harith al Ansariyyah, also called Umm Waraqah bint Nawfal, was a female companion who embraced Islam and gave her pledge to the Prophet Muhammad ﷺ. She used to memorise the Quran, and she asked him for permission to go out with him to Badr to treat the wounded and the sick, so he named her al Shahidah."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — أم ورقة الأنصارية",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85_%D9%88%D8%B1%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A%D8%A9"
+    }
+  ]
 },
 {
   "id": "aws-bin-obadah-street",
@@ -17147,18 +17161,23 @@ window.STREETS = [
   "id": "abi-murthed-al-ganwi",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع أبي مرثد الغنوي",
   "en": "Abi Murthed Al Ganwi Street",
   "meaning": {
-    "en": "An Emirati figure of the Ganwi family",
-    "ar": "شخصية إماراتية من أسرة الغنوي"
+    "ar": "صحابي بدري من قبيلة غنى",
+    "en": "A companion of Badr from the Ghanwi"
   },
   "story": {
-    "en": "The street carries the name of Abi Murthed, an Emirati figure of the Ganwi family. No published biography of him was found.",
-    "ar": "سُمّي الشارع باسم أبي مرثد، وهو شخصية إماراتية من أسرة الغنوي، ولم يُعثر على ترجمة منشورة له."
+    "ar": "أبو مرثد كناز بن الحصين الغنوي، صحابي بدري، شهد المشاهد كلها، وتوفي سنة ١٢ هـ في عهد أبي بكر الصديق.",
+    "en": "Abu Murthad Kinaz ibn al Husayn al Ghanwi was a companion who fought at Badr and attended all the expeditions. He died in the year 12 AH in the time of Abu Bakr al Siddiq."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — أبو مرثد الغنوي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D9%85%D8%B1%D8%AB%D8%AF_%D8%A7%D9%84%D8%BA%D9%86%D9%88%D9%8A"
+    }
+  ]
 },
 {
   "id": "abi-mussa-al-ashari",
@@ -27677,18 +27696,23 @@ window.STREETS = [
   "id": "sheikh-mohamed-bin-hamad-al-sharqi-street",
   "emirate": "fujairah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع الشيخ محمد بن حمد الشرقي",
   "en": "Sheikh Mohamed Bin Hamad Al Sharqi Street",
   "meaning": {
-    "en": "An Emirati figure of the Sharqi family",
-    "ar": "شخصية إماراتية من أسرة الشرقي"
+    "ar": "حاكم الفجيرة من ١٩٤٢ إلى ١٩٧٤",
+    "en": "Ruler of Fujairah from 1942 to 1974"
   },
   "story": {
-    "en": "The street carries the name of Sheikh Mohamed bin Hamad of the Al Sharqi family, the ruling family of Fujairah. No published biography of him was found, so the card records the name and the family, and claims nothing further.",
-    "ar": "يحمل الشارع اسم الشيخ محمد بن حمد من أسرة آل الشرقي، الأسرة الحاكمة في إمارة الفجيرة. ولم يُعثر على ترجمة منشورة له، فالبطاقة تسجّل الاسم والأسرة ولا تنسب إليه غيرهما."
+    "ar": "الشيخ محمد بن حمد الشرقي، من مواليد سنة ١٩٠٨ وتوفي في ٦ سبتمبر ١٩٧٤، حاكم الفجيرة من سنة ١٩٤٢ إلى سنة ١٩٧٤، وشارك في تأسيس دولة الإمارات العربية المتحدة، وحضر اجتماعات تأسيسها في ٢ ديسمبر ١٩٧١، ووقّع على دستور الدولة.",
+    "en": "Sheikh Mohammed bin Hamad Al Sharqi, born in 1908 and died on 6 September 1974, ruled Fujairah from 1942 to 1974. He took part in founding the United Arab Emirates, attended its founding meetings on 2 December 1971, and signed the state constitution."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — محمد بن حمد الشرقي",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A"
+    }
+  ]
 },
 {
   "id": "sheikh-rasheed-street",
@@ -30757,18 +30781,23 @@ window.STREETS = [
   "id": "ka-eb-bin-amr-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع كعب بن عمرو",
   "en": "Ka'eb Bin Amr Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي من الأنصار من بني سواد",
+    "en": "An Ansari companion of Banu Suwad"
   },
   "story": {
-    "en": "The street carries the name of كعب بن عمرو. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم كعب بن عمرو، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "أبو اليسر كعب بن عمرو، صحابي من الأنصار من بني سواد بن غنم، شهد بيعة العقبة الثانية والمشاهد كلها، وكان آخر من شهد غزوة بدر وفاةً، وتوفي سنة ٥٥ هـ.",
+    "en": "Abu al Yasar Ka'b ibn Amr was a companion from the Ansar of Banu Suwad ibn Ghanm. He attended the Pledge of al Aqabah the Second and all the expeditions, and he was the last of the Badr companions to die. He died in the year 55 AH."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — أبو اليسر كعب بن عمرو",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%8A%D8%B3%D8%B1_%D9%83%D8%B9%D8%A8_%D8%A8%D9%86_%D8%B9%D9%85%D8%B1%D9%88"
+    }
+  ]
 },
 {
   "id": "kaeb-bin-omair-street",
@@ -32701,35 +32730,45 @@ window.STREETS = [
   "id": "sheikh-mohammad-bin-saqr-al-qasimi-square",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "ميدان الشيخ محمد بن صقر القاسمي",
   "en": "Sheikh Mohammad Bin Saqr Al Qasimi Square",
   "meaning": {
-    "en": "An Emirati figure of the Qasimi family",
-    "ar": "شخصية إماراتية من أسرة القاسمي"
+    "ar": "تولى حكم الشارقة لعدة أيام في ١٩٥١",
+    "en": "Briefly in charge of Sharjah in 1951"
   },
   "story": {
-    "en": "The street carries the name of Sheikh Mohammad Bin Saqr, an Emirati figure of the Qasimi family. No published biography of him was found.",
-    "ar": "سُمّي الميدان باسم الشيخ محمد بن صقر القاسمي، وهو شخصية إماراتية من أسرة القاسمي، ولم يُعثر على ترجمة منشورة له."
+    "ar": "محمد بن صقر بن خالد القاسمي، تولى حكم إمارة الشارقة من ٢٣ مارس ١٩٥١ بعد وفاة أخيه سلطان الثاني بن صقر القاسمي، ووالده صقر بن خالد القاسمي حاكم الشارقة من ١٨٨٣ إلى ١٩١٤.",
+    "en": "Mohammed ibn Saqr ibn Khalid al Qasimi took charge of the Emirate of Sharjah from 23 March 1951, after the death of his brother Sultan II ibn Saqr al Qasimi. His father, Saqr ibn Khalid al Qasimi, ruled Sharjah from 1883 to 1914."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — محمد بن صقر القاسمي",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B5%D9%82%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85%D9%8A"
+    }
+  ]
 },
 {
   "id": "sheikh-mohammed-bin-saqr-al-qasimi-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع الشيخ محمد بن صقر القاسمي",
   "en": "Sheikh Mohammed Bin Saqr Al Qasimi Street",
   "meaning": {
-    "en": "An Emirati figure of the Qasimi family",
-    "ar": "شخصية إماراتية من أسرة القاسمي"
+    "ar": "تولى حكم الشارقة لعدة أيام في ١٩٥١",
+    "en": "Briefly in charge of Sharjah in 1951"
   },
   "story": {
-    "en": "The street carries the name of Sheikh Mohammed Bin Saqr, an Emirati figure of the Qasimi family. No published biography of him was found.",
-    "ar": "سُمّي الشارع باسم الشيخ محمد بن صقر القاسمي، وهو شخصية إماراتية من أسرة القاسمي، ولم يُعثر على ترجمة منشورة له."
+    "ar": "محمد بن صقر بن خالد بن سلطان بن صقر بن راشد القاسمي، تولى حكم إمارة الشارقة اعتباراً من ٢٣ مارس ١٩٥١ بعد وفاة أخيه سلطان الثاني بن صقر القاسمي، ثم نُصّب ابن أخيه صقر بن سلطان القاسمي حاكماً في ٢١ مايو ١٩٥١. ووالده صقر بن خالد القاسمي حاكم الشارقة من ١٨٨٣ إلى ١٩١٤.",
+    "en": "Mohammed ibn Saqr ibn Khalid ibn Sultan ibn Saqr ibn Rashid al Qasimi took charge of the Emirate of Sharjah from 23 March 1951, after the death of his brother Sultan II ibn Saqr al Qasimi; his nephew Saqr ibn Sultan al Qasimi was then installed as ruler on 21 May 1951. His father was Saqr ibn Khalid al Qasimi, ruler of Sharjah from 1883 to 1914."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — محمد بن صقر القاسمي",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B5%D9%82%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85%D9%8A"
+    }
+  ]
 },
 {
   "id": "sheikh-mohammed-bin-sultan-al-qasimi-street",
