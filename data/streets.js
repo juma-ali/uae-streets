@@ -22126,18 +22126,23 @@ window.STREETS = [
   "id": "al-harith-bin-ar-rabee-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع الحارِث بن الرَّبِيع",
   "en": "Al Harith Bin Ar Rabee' Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي من بني عبس",
+    "en": "A companion from Banu Abs"
   },
   "story": {
-    "en": "The street carries the name of الحارِث بن الرَّبِيع. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم الحارِث بن الرَّبِيع، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "الحارث بن الربيع بن زياد العبسي، صحابي من بني عبس، كان من وفد بني عبس الذين وفدوا على النبي محمد ﷺ، وهو ابن الربيع العبسي صاحب القصة مع الشاعر لبيد بن ربيعة عند النعمان بن المنذر.",
+    "en": "Al Harith ibn al Rabi ibn Ziyad al Abbasi, a companion from Banu Abs, came in the Banu Abs delegation to the Prophet Muhammad (peace be upon him). He was the son of al Rabi al Abbasi, the one of the story with the poet Labid ibn Rabiah at al Numan ibn al Mundhir."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — الحارث بن الربيع العبسي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%AB%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D8%B9%D8%A8%D8%B3%D9%8A"
+    }
+  ]
 },
 {
   "id": "al-harith-bin-aws-bin-mu-adh-street",
@@ -23911,18 +23916,23 @@ window.STREETS = [
   "id": "hind-bint-usayd-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع هِند بنت أسَيد",
   "en": "Hind Bint Usayd Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابية وراوية للحديث النبوي",
+    "en": "A female companion and hadith narrator"
   },
   "story": {
-    "en": "The street carries the name of هِند بنت أسَيد. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم هِند بنت أسَيد، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "هند بنت أسيد بن حضير الحضيري الأنصارية الأشهلية، صحابية وراوية للحديث النبوي، وهي ابنة الصحابي أسيد بن حضير، وأسلمت عندما أسلم والدها.",
+    "en": "Hind bint Usayd ibn Hudayr al Ansariyyah al Ashhaliyyah, a female companion and narrator of hadith, was the daughter of the companion Usayd ibn Hudayr, and she embraced Islam when her father did."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — هند بنت أسيد الأنصاري",
+      "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%20%D8%A8%D9%86%D8%AA%20%D8%A3%D8%B3%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A"
+    }
+  ]
 },
 {
   "id": "hirash-bin-umayah-street",
@@ -24086,18 +24096,23 @@ window.STREETS = [
   "id": "ibrahim-at-taymi-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع إبراهِيم التَّيمِي",
   "en": "Ibrahim At Taymi Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "تابعي كوفي من رواة الحديث النبوي",
+    "en": "A Kufan tabi'i and hadith narrator"
   },
   "story": {
-    "en": "The street carries the name of إبراهِيم التَّيمِي. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم إبراهِيم التَّيمِي، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "إبراهيم بن يزيد بن شريك التيمي، أبو أسماء الكوفي، تابعي وراوٍ للحديث النبوي من أهل الكوفة، وروى له الجماعة.",
+    "en": "Ibrahim ibn Yazid ibn Shurayk al Taymi, Abu Asma al Kufi, was a tabi'i and narrator of hadith from Kufah, and the hadith compilers narrated from him."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — إبراهيم التيمي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A7%D9%84%D8%AA%D9%8A%D9%85%D9%8A"
+    }
+  ]
 },
 {
   "id": "imran-bin-talhah-street",
@@ -24176,18 +24191,23 @@ window.STREETS = [
   "id": "jacques-chirac-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع جاك شيراك",
   "en": "Jacques Chirac Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "رئيس الجمهورية الفرنسية الأسبق",
+    "en": "Former president of the French Republic"
   },
   "story": {
-    "en": "The street carries the name of جاك شيراك. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم جاك شيراك، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "جاك رينيه شيراك، من مواليد ٢٩ نوفمبر ١٩٣٢ وتوفي في ٢٦ سبتمبر ٢٠١٩، تولى رئاسة الجمهورية الفرنسية من عام ١٩٩٥ حتى عام ٢٠٠٧، وكان قبل ذلك رئيس وزراء فرنسا مرتين وعمدة باريس من ١٩٧٧ إلى ١٩٩٥.",
+    "en": "Jacques Rene Chirac, born on 29 November 1932 and died on 26 September 2019, served as president of the French Republic from 1995 to 2007. Before that he was twice prime minister of France and mayor of Paris from 1977 to 1995."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — جاك شيراك",
+      "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%83%20%D8%B4%D9%8A%D8%B1%D8%A7%D9%83"
+    }
+  ]
 },
 {
   "id": "jubara-bin-hasan-al-marar-street",
@@ -24466,18 +24486,23 @@ window.STREETS = [
   "id": "khalid-bin-thabit-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع خالِد بن ثابِت",
   "en": "Khalid Bin Thabit Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي من بني فهم، قائد في فتوح الشام ومصر",
+    "en": "A companion of Banu Fahm and a commander in the conquests"
   },
   "story": {
-    "en": "The street carries the name of خالِد بن ثابِت. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم خالِد بن ثابِت، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "خالد بن ثابت بن ظاعن الفهمي، صحابي من بني فهم، من قادة المسلمين في فتوح الشام، وهو فاتح القدس في عهد عمر بن الخطاب، وتولى أمور بحر مصر سنة ٥٠ هـ، وغزا المغرب سنة ٥٤ هـ، وشهد فتح مصر مع عمرو بن العاص، وهو جد أمراء مصر.",
+    "en": "Khalid ibn Thabit ibn Dha'in al Fahmi, a companion from Banu Fahm, was one of the Muslim commanders in the conquests of the Levant. He opened Jerusalem in the time of Umar ibn al Khattab, oversaw the Egyptian fleet in the year 50 AH, raided the Maghrib in 54 AH, and took part in the conquest of Egypt with Amr ibn al As. He was the grandfather of the governors of Egypt."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — خالد بن ثابت الفهمي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%84%D8%AF%20%D8%A8%D9%86%20%D8%AB%D8%A7%D8%A8%D8%AA%20%D8%A7%D9%84%D9%81%D9%87%D9%85%D9%8A"
+    }
+  ]
 },
 {
   "id": "khalifa-bin-zayed-street",
@@ -24843,18 +24868,23 @@ window.STREETS = [
   "id": "mas-oud-bin-al-aswad-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع مَسعُود بن الأسوَد",
   "en": "Mas'oud Bin Al Aswad Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي استشهد في غزوة مؤتة",
+    "en": "A companion martyred at Mu'tah"
   },
   "story": {
-    "en": "The street carries the name of مَسعُود بن الأسوَد. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم مَسعُود بن الأسوَد، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "مسعود بن الأسود بن حارثة بن نضلة بن عوف بن عبيد بن عويج بن عدي بن كعب القرشي، صحابي من بني عدي بن كعب، وأمه العجماء بنت عامر، شهد غزوة مؤتة واستشهد فيها سنة ٨ هـ.",
+    "en": "Masoud ibn al Aswad ibn Harithah ibn Nadhlah ibn Awf ibn Ubayd ibn Uwayj ibn Adi ibn Ka'b al Qurashi, a companion from Banu Adi ibn Ka'b, whose mother was al Ajma bint Amir. He fought at the Battle of Mu'tah and was martyred there in the year 8 AH."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — مسعود بن الأسود",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%B9%D9%88%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF"
+    }
+  ]
 },
 {
   "id": "mejren-bin-mohammed-al-marar-street",
@@ -25065,18 +25095,23 @@ window.STREETS = [
   "id": "mubarak-bin-mohammed-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع مبارك بن محمد",
   "en": "Mubarak Bin Mohammed Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "أول وزير للداخلية في الإمارات",
+    "en": "First minister of interior of the UAE"
   },
   "story": {
-    "en": "The street carries the name of مبارك بن محمد. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم مبارك بن محمد، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "مبارك بن محمد بن خليفة آل نهيان، من مواليد سنة ١٩٣٥ وتوفي في ٢٥ فبراير ٢٠١٠، أول وزير للداخلية في دولة الإمارات العربية المتحدة، وهو الابن الثاني للشيخ محمد بن خليفة بن زايد آل نهيان.",
+    "en": "Mubarak ibn Mohammed ibn Khalifa Al Nahyan, born in 1935 and died on 25 February 2010, was the first minister of interior of the United Arab Emirates. He was the second son of Sheikh Mohammed bin Khalifa bin Zayed Al Nahyan."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — مبارك بن محمد بن خليفة آل نهيان",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D8%A7%D8%B1%D9%83%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%AE%D9%84%D9%8A%D9%81%D8%A9%20%D8%A2%D9%84%20%D9%86%D9%87%D9%8A%D8%A7%D9%86"
+    }
+  ]
 },
 {
   "id": "murshid-bin-ali-al-marar-street",
@@ -25386,18 +25421,23 @@ window.STREETS = [
   "id": "rabee-ah-ar-ra-iy-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع رَبِيعة الرَّأي",
   "en": "Rabee'ah Ar Ra-iy Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "تابعي وفقيه المدينة من أصحاب الرأي",
+    "en": "A tabi'i and jurist of Madinah from the people of ra'y"
   },
   "story": {
-    "en": "The street carries the name of رَبِيعة الرَّأي. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم رَبِيعة الرَّأي، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "ربيعة بن أبي عبد الرحمن فرّوخ التيمي المدني، المعروف بربيعة الرأي، تابعي وراوٍ للحديث النبوي من أصحاب الرأي، وكان صاحب الفتوى بالمدينة، وتفقه به مالك بن أنس، وتوفي سنة ١٣٦ هـ / ٧٥٣ م في الهاشمية من أرض الأنبار.",
+    "en": "Rabi'ah ibn Abi Abd al Rahman Farrukh al Taymi al Madani, known as Rabi'ah al Ra'i, was a tabi'i and narrator of hadith among the people of ra'y. He was the mufti of Madinah, and Malik ibn Anas studied fiqh under him. He died in the year 136 AH / 753 CE at al Hashimiyyah in the land of al Anbar."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — ربيعة الرأي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A3%D9%8A"
+    }
+  ]
 },
 {
   "id": "rabi-al-awwal-street",
@@ -25505,35 +25545,45 @@ window.STREETS = [
   "id": "rifa-ah-bin-amr-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع رِفاعة بن عَمرو",
   "en": "Rifa'ah Bin 'Amr Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي أنصاري قُتل في غزوة أحد",
+    "en": "An Ansari companion killed at Uhud"
   },
   "story": {
-    "en": "The street carries the name of رِفاعة بن عَمرو. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم رِفاعة بن عَمرو، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "رفاعة بن عمرو بن زيد، صحابي من الأنصار، شهد بيعة العقبة الثانية، وشهد غزوة بدر، وقُتل في غزوة أحد.",
+    "en": "Rifa'ah ibn Amr ibn Zayd, a companion from the Ansar, attended the Pledge of al Aqabah the Second, fought at the Battle of Badr, and was killed at the Battle of Uhud."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — رفاعة بن عمرو بن زيد",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%81%D8%A7%D8%B9%D8%A9%20%D8%A8%D9%86%20%D8%B9%D9%85%D8%B1%D9%88%20%D8%A8%D9%86%20%D8%B2%D9%8A%D8%AF"
+    }
+  ]
 },
 {
   "id": "rifa-ah-bin-rafi-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع رِفاعة بن رافِع",
   "en": "Rifa'ah Bin Rafi' Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي من بني زريق من الخزرج",
+    "en": "A companion of Banu Zurayq of the Khazraj"
   },
   "story": {
-    "en": "The street carries the name of رِفاعة بن رافِع. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم رِفاعة بن رافِع، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "رفاعة بن رافع بن مالك، صحابي من بني زريق من الخزرج، شهد بيعة العقبة الثانية والمشاهد كلها مع النبي محمد ﷺ، وتوفي سنة ٤١ هـ في أول عهد معاوية بن أبي سفيان.",
+    "en": "Rifa'ah ibn Rafi ibn Malik, a companion from Banu Zurayq of the Khazraj, attended the Pledge of al Aqabah the Second and all the expeditions with the Prophet Muhammad (peace be upon him). He died in the year 41 AH at the beginning of the time of Mu'awiyah ibn Abi Sufyan."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — رفاعة بن رافع بن مالك",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%81%D8%A7%D8%B9%D8%A9%20%D8%A8%D9%86%20%D8%B1%D8%A7%D9%81%D8%B9%20%D8%A8%D9%86%20%D9%85%D8%A7%D9%84%D9%83"
+    }
+  ]
 },
 {
   "id": "rifa-ah-bin-waqsh-street",
@@ -25680,18 +25730,23 @@ window.STREETS = [
   "id": "sahl-ibn-al-handhaliyah-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع سهل ابن الحنظلية",
   "en": "Sahl Ibn Al Handhaliyah Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي أنصاري شهد بيعة الرضوان",
+    "en": "An Ansari companion at the Pledge of Ridwan"
   },
   "story": {
-    "en": "The street carries the name of سهل ابن الحنظلية. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم سهل ابن الحنظلية، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "سهل ابن الحنظلية الأنصاري، صحابي من الأنصار، شهد بيعة الرضوان، وروى الحديث النبوي، وشارك في الفتح الإسلامي للشام.",
+    "en": "Sahl ibn al Hanthaliyah al Ansari, a companion from the Ansar, attended the Pledge of al Ridwan, narrated hadith, and took part in the Islamic conquest of the Levant."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — سهل ابن الحنظلية الأنصاري",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%87%D9%84%20%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D8%AD%D9%86%D8%B8%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A"
+    }
+  ]
 },
 {
   "id": "saif-ghobash-street",
@@ -26697,18 +26752,23 @@ window.STREETS = [
   "id": "yahya-bin-ubad-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع يَحيَى بن عُباد",
   "en": "Yahya Bin 'Ubad Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "تابعي كوفي من رواة الحديث",
+    "en": "A Kufan tabi'i and hadith narrator"
   },
   "story": {
-    "en": "The street carries the name of يَحيَى بن عُباد. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم يَحيَى بن عُباد، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "يحيى بن عباد بن شيبان بن مالك الأنصاري السلمي، أبو هبيرة الكوفي، تابعي وراوٍ للحديث النبوي من أهل الكوفة، من الطبقة الرابعة، وروى له البخاري في الأدب المفرد وروى له الباقون.",
+    "en": "Yahya ibn Ubad ibn Shayban ibn Malik al Ansari al Sulami, Abu Hubayrah al Kufi, was a tabi'i and narrator of hadith from Kufah, of the fourth tier. al Bukhari narrated from him in al Adab al Mufrad, and the rest of the compilers also narrated from him."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — يحيى بن عباد الأنصاري",
+      "url": "https://ar.wikipedia.org/wiki/%D9%8A%D8%AD%D9%8A%D9%89%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A"
+    }
+  ]
 },
 {
   "id": "yahya-bin-bukayr-street",
@@ -26787,18 +26847,23 @@ window.STREETS = [
   "id": "yazeed-bin-al-akhnas-street",
   "emirate": "abu-dhabi",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع يَزيد بن الأَخنَس",
   "en": "Yazeed Bin Al Akhnas Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي من بني سليم",
+    "en": "A companion of Banu Sulaym"
   },
   "story": {
-    "en": "The street carries the name of يَزيد بن الأَخنَس. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم يَزيد بن الأَخنَس، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "يزيد بن الأخنس بن حبيب بن جرة السلمي، صحابي من بني سليم، شهد فتح مكة وبدر وبعض الغزوات والفتوحات الإسلامية، وكنيته أبو معن.",
+    "en": "Yazeed ibn al Akhnas ibn Habib ibn Jurrah al Sulami, a companion from Banu Sulaym, witnessed the conquest of Makkah, Badr and other expeditions and Islamic conquests. His kunya was Abu Ma'an."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — يزيد بن الأخنس السلمي",
+      "url": "https://ar.wikipedia.org/wiki/%D9%8A%D8%B2%D9%8A%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%AE%D9%86%D8%B3%20%D8%A7%D9%84%D8%B3%D9%84%D9%85%D9%8A"
+    }
+  ]
 },
 {
   "id": "yazeed-bin-al-aswad-street",
@@ -27461,18 +27526,23 @@ window.STREETS = [
   "id": "mohammad-bin-matar-road",
   "emirate": "fujairah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "طريق محمد بن مطر",
   "en": "Mohammad Bin Matar Road",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "عالم دين سعودي أستاذ الحديث",
+    "en": "A Saudi hadith scholar and professor"
   },
   "story": {
-    "en": "The street carries the name of محمد بن مطر. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم محمد بن مطر، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "محمد بن مطر الزهراني، عالم دين سعودي وأستاذ الحديث النبوي بالجامعة الإسلامية بالمدينة المنورة وجامعة أم القرى، من مواليد سنة ١٣٧٠ هـ / ١٩٥١ م، وتوفي سنة ١٤٢٧ هـ / ٢٠٠٦ م.",
+    "en": "Mohammed ibn Matar al Zahrani was a Saudi religious scholar and professor of hadith at the Islamic University of Madinah and Umm al Qura University. He was born in the year 1370 AH / 1951 CE and died in 1427 AH / 2006 CE."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — محمد بن مطر الزهراني",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D9%85%D8%B7%D8%B1%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D9%86%D9%8A"
+    }
+  ]
 },
 {
   "id": "seif-aldawlah-road",
@@ -27809,18 +27879,23 @@ window.STREETS = [
   "id": "abdul-salam-arif-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع عبد السلام عارف",
   "en": "Abdul Salam Arif Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "رئيس جمهورية العراق الأسبق",
+    "en": "Former president of the Republic of Iraq"
   },
   "story": {
-    "en": "The street carries the name of عبد السلام عارف. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم عبد السلام عارف، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "عبد السلام محمد عارف ياس خضر الجميلي، من مواليد ٢١ مارس ١٩٢١ وتوفي في ١٣ أبريل ١٩٦٦، ضابط عسكري، تولى منصب نائب رئيس الوزراء ووزير الداخلية بالوكالة عام ١٩٥٨، ورئيس جمهورية العراق من عام ١٩٦٣ إلى عام ١٩٦٦.",
+    "en": "Abd al Salam Mohammed Arif Yass Khudayr al Jamili, born on 21 March 1921 and died on 13 April 1966, was a military officer. He served as deputy prime minister and acting minister of interior in 1958, and as president of the Republic of Iraq from 1963 to 1966."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — عبد السلام عارف",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D8%A7%D8%B1%D9%81"
+    }
+  ]
 },
 {
   "id": "abdulla-bin-mas-oud-street",
@@ -29688,18 +29763,23 @@ window.STREETS = [
   "id": "asem-bin-amr-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع عاصم بن عمرو",
   "en": "Asem Bin Amr Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "من قادة فتوح العراق وأخو القعقاع",
+    "en": "A commander in the conquests of Iraq, brother of al Qa'qa'"
   },
   "story": {
-    "en": "The street carries the name of عاصم بن عمرو. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم عاصم بن عمرو، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "عاصم بن عمرو بن مالك الأسيدي التميمي، من بني تميم، وأخو القعقاع بن عمرو، من قادة المسلمين في فتوح العراق وبلاد فارس، شهد حروب الردة مع خالد بن الوليد، وشارك في معركة القادسية، ثم قاد الجيش إلى فتح طبرستان.",
+    "en": "Asim ibn Amr ibn Malik al Asidi al Tamimi was from Banu Tamim and the brother of al Qa'qa ibn Amr. He was one of the Muslim commanders in the conquests of Iraq and Persia, took part in the Riddah wars with Khalid ibn al Walid, fought at the Battle of al Qadisiyyah, and then led the army in the conquest of Tabaristan."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — عاصم بن عمرو التميمي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%B5%D9%85%20%D8%A8%D9%86%20%D8%B9%D9%85%D8%B1%D9%88%20%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D9%85%D9%8A"
+    }
+  ]
 },
 {
   "id": "asem-bin-dulf-street",
@@ -29931,18 +30011,23 @@ window.STREETS = [
   "id": "fatimah-bint-al-waleed-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع فاطمة بنت الوليد",
   "en": "Fatimah Bint Al Waleed Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابية أخت خالد بن الوليد",
+    "en": "A companion and sister of Khalid ibn al Walid"
   },
   "story": {
-    "en": "The street carries the name of فاطمة بنت الوليد. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم فاطمة بنت الوليد، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "فاطمة بنت الوليد بن المغيرة القرشية المخزومية، صحابية وأخت خالد بن الوليد، وأمها حنتمة بنت هاشم الكنانية، وتزوجها ابن عمها الحارث بن هشام بن المغيرة فولدت له عبد الرحمن وأم حكيم.",
+    "en": "Fatimah bint al Walid ibn al Mughirah al Qurashiyyah al Makhzumiyyah was a companion and the sister of Khalid ibn al Walid. Her mother was Hantamah bint Hashim al Kananiyyah, and her cousin al Harith ibn Hisham ibn al Mughirah married her; she bore him Abd al Rahman and Umm Hakim."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — فاطمة بنت الوليد بن المغيرة",
+      "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B7%D9%85%D8%A9%20%D8%A8%D9%86%D8%AA%20%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D9%85%D8%BA%D9%8A%D8%B1%D8%A9"
+    }
+  ]
 },
 {
   "id": "fatimah-bint-asad-street",
@@ -29970,18 +30055,23 @@ window.STREETS = [
   "id": "habar-al-aswad-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع هبار الأسود",
   "en": "Habar Al Aswad Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي قرشي أسلم عام الفتح",
+    "en": "A Qurashi companion of the Conquest year"
   },
   "story": {
-    "en": "The street carries the name of هبار الأسود. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم هبار الأسود، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "هبار بن الأسود بن المطلب بن أسد بن عبد العزى بن قصي القرشي، صحابي أسلم عام الفتح، ورحل إلى الشام أيام الفتوح، وعاد في عهد عمر بن الخطاب، وهو جد الهباريين ملوك السند.",
+    "en": "Habar ibn al Aswad ibn al Muttalib ibn Asad ibn Abd al Uzza ibn Qusayy al Qurashi was a companion who converted in the Year of the Conquest. He travelled to the Levant during the conquests and returned in the time of Umar ibn al Khattab. He was the ancestor of the Habbarids, the rulers of Sindh."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — هبار بن الأسود",
+      "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%A8%D8%A7%D8%B1%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF"
+    }
+  ]
 },
 {
   "id": "habeeb-bin-qurah-street",
@@ -30521,18 +30611,23 @@ window.STREETS = [
   "id": "ibrahim-mohammed-al-medfa-a-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع إبراهيم محمد المدفع",
   "en": "Ibrahim Mohammed Al Medfa'a Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "أديب وصحافي من الشارقة",
+    "en": "A writer and journalist from Sharjah"
   },
   "story": {
-    "en": "The street carries the name of إبراهيم محمد المدفع. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم إبراهيم محمد المدفع، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "إبراهيم بن محمد بن عبدالله المدفع الحارثي، أديب وشاعر وصحافي، لُقب بالمدفع نسبة إلى سرايا المدفعية التي عهدت إلى عائلته في الحقبة العثمانية، ولد سنة ١٩٠٩ وتوفي سنة ١٩٨٣، عمل وزيراً ومستشاراً لحكام إمارة الشارقة، وأصدر أول صحيفة في الشارقة سنة ١٩٢٧، وأسس مكتبة عامة عام ١٩٣٣.",
+    "en": "Ibrahim ibn Mohammed ibn Abdullah al Mudfa al Harithi was a writer, poet and journalist. He was nicknamed al Mudfa after the artillery companies entrusted to his family in the Ottoman period. Born in 1909 and died in 1983, he served as minister and advisor to the rulers of the Emirate of Sharjah, issued the first newspaper in Sharjah in 1927, and founded a public library in 1933."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — إبراهيم بن محمد المدفع",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%85%D8%AF%D9%81%D8%B9"
+    }
+  ]
 },
 {
   "id": "ismael-al-shaheed-street",
@@ -31183,18 +31278,23 @@ window.STREETS = [
   "id": "mohrez-bin-al-amer-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع محرز بن العامر",
   "en": "Mohrez Bin Al Amer Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي خزرجي شهد غزوة بدر",
+    "en": "A Khazraji companion at the Battle of Badr"
   },
   "story": {
-    "en": "The street carries the name of محرز بن العامر. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم محرز بن العامر، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "محرز بن عامر بن مالك بن عدي الخزرجي الأنصاري، صحابي من قبيلة الخزرج من الأنصار، شهد مع النبي محمد ﷺ غزوة بدر، وتوفي صبيحة خروج النبي إلى غزوة أحد.",
+    "en": "Muharriz ibn Amir ibn Malik ibn Adi al Khazraji al Ansari was a companion from the Khazraj tribe of the Ansar. He fought at the Battle of Badr with the Prophet Muhammad (peace be upon him), and he died on the morning the Prophet set out for the Battle of Uhud."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — محرز بن عامر",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D8%B2%20%D8%A8%D9%86%20%D8%B9%D8%A7%D9%85%D8%B1"
+    }
+  ]
 },
 {
   "id": "mousa-bin-talha-street",
@@ -31278,18 +31378,23 @@ window.STREETS = [
   "id": "mundher-bin-mohammed-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع منذر بن محمد",
   "en": "Mundher Bin Mohammed Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "سادس أمراء الأندلس الأمويين",
+    "en": "Sixth Umayyad emir of al Andalus"
   },
   "story": {
-    "en": "The street carries the name of منذر بن محمد. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم منذر بن محمد، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "أبو الحكم المنذر بن محمد، من مواليد سنة ٢٢٩ هـ / ٨٤٤ م وتوفي سنة ٢٧٥ هـ / ٨٨٨ م، سادس أمراء الدولة الأموية في الأندلس، حكم الأندلس عامين خلفاً لوالده الأمير محمد بن عبد الرحمن، وتوفي وهو يحاصر عمر بن حفصون.",
+    "en": "Abu al Hakam al Mundhir ibn Mohammed, born in the year 229 AH / 844 CE and died in 275 AH / 888 CE, was the sixth Umayyad emir of al Andalus. He ruled al Andalus for two years after his father the emir Mohammed ibn Abd al Rahman, and died while besieging Umar ibn Hafsun."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — المنذر بن محمد",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%B0%D8%B1%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF"
+    }
+  ]
 },
 {
   "id": "munther-bin-qudamah-street",
@@ -31701,18 +31806,23 @@ window.STREETS = [
   "id": "otbah-bin-abdullah-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع عتبة بن عبد الله",
   "en": "Otbah Bin Abdullah Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي خزرجي شهد بدراً وأحداً",
+    "en": "A Khazraji companion at Badr and Uhud"
   },
   "story": {
-    "en": "The street carries the name of عتبة بن عبد الله. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم عتبة بن عبد الله، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "عتبة بن عبد الله بن صخر الخزرجي الأنصاري، صحابي من قبيلة الخزرج من الأنصار، شهد مع النبي محمد ﷺ غزوة بدر وغزوة أحد.",
+    "en": "Utbah ibn Abdullah ibn Sakhr al Khazraji al Ansari was a companion from the Khazraj tribe of the Ansar. He fought at the Battles of Badr and Uhud with the Prophet Muhammad (peace be upon him)."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — عتبة بن عبد الله",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%AA%D8%A8%D8%A9%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87"
+    }
+  ]
 },
 {
   "id": "othman-bin-al-suheer-street",
@@ -31919,18 +32029,23 @@ window.STREETS = [
   "id": "rafi-bin-yazeed-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع رافع بن يزيد",
   "en": "Rafi' Bin Yazeed Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي أشهلي شهد بدراً وأحداً",
+    "en": "An Ashhali companion at Badr and Uhud"
   },
   "story": {
-    "en": "The street carries the name of رافع بن يزيد. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم رافع بن يزيد، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "رافع بن يزيد بن كرز بن سكن الأشهلي الأوسي الأنصاري، صحابي من بني عبد الأشهل من الأوس، شهد مع النبي محمد ﷺ غزوة بدر وغزوة أحد، وقُتل يوم أحد.",
+    "en": "Rafi ibn Yazeed ibn Kurz ibn Sakan al Ashhali al Aws al Ansari was a companion from Banu Abd al Ashhal of the Aws. He fought at the Battles of Badr and Uhud with the Prophet Muhammad (peace be upon him) and was killed on the day of Uhud."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — رافع بن يزيد الأنصاري",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D9%81%D8%B9%20%D8%A8%D9%86%20%D9%8A%D8%B2%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A"
+    }
+  ]
 },
 {
   "id": "rashid-bin-muhammad-khadim-square",
@@ -31987,18 +32102,23 @@ window.STREETS = [
   "id": "sa-ad-bin-amr-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع سعد بن عمرو",
   "en": "Sa'ad Bin Amr Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي خزرجي شهد غزوة أحد",
+    "en": "A Khazraji companion at the Battle of Uhud"
   },
   "story": {
-    "en": "The street carries the name of سعد بن عمرو. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم سعد بن عمرو، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "سعد بن عمرو بن حرام الخزرجي الأنصاري، صحابي من قبيلة الخزرج من الأنصار، شهد غزوة أحد وما تلاها مع النبي محمد ﷺ، وتوفي نحو سنة ٣٧ هـ / ٦٥٧ م.",
+    "en": "Sa'd ibn Amr ibn Haram al Khazraji al Ansari was a companion from the Khazraj tribe of the Ansar. He fought at the Battle of Uhud and what followed it with the Prophet Muhammad (peace be upon him), and he died around the year 37 AH / 657 CE."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — سعد بن عمرو بن حرام",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%AF%20%D8%A8%D9%86%20%D8%B9%D9%85%D8%B1%D9%88%20%D8%A8%D9%86%20%D8%AD%D8%B1%D8%A7%D9%85"
+    }
+  ]
 },
 {
   "id": "sa-ad-bin-suhail-street",
@@ -32021,18 +32141,23 @@ window.STREETS = [
   "id": "sa-ad-bin-zayd-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع سعد بن زيد",
   "en": "Sa'ad Bin Zayd Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي أشهلي من الأنصار",
+    "en": "An Ashhali companion of the Ansar"
   },
   "story": {
-    "en": "The street carries the name of سعد بن زيد. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم سعد بن زيد، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "سعد بن زيد بن مالك الأشهلي، صحابي من الأنصار من بني عبد الأشهل، شهد مع النبي محمد ﷺ غزواته بعد الهجرة، وأرسله النبي إلى نجد بسبايا غزوة بني قريظة ليشتري بها خيلاً وسلاحاً، وقُدِّم لقيادة السرية التي بُعثت لهدم صنم مناة في رمضان سنة ٨ هـ.",
+    "en": "Sa'd ibn Zayd ibn Malik al Ashhali was a companion from the Ansar of Banu Abd al Ashhal. He fought the expeditions with the Prophet Muhammad (peace be upon him) after the Hijrah. The Prophet sent him to Najd with captives from the Banu Qurayzah expedition to buy horses and arms with them, and he was put in charge of the force sent to destroy the idol of Manat in Ramadan of the year 8 AH."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — سعد بن زيد الأشهلي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%AF%20%D8%A8%D9%86%20%D8%B2%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D9%84%D9%8A"
+    }
+  ]
 },
 {
   "id": "sa-ed-bin-salamah-street",
@@ -32089,18 +32214,23 @@ window.STREETS = [
   "id": "sa-eed-bin-yassar-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع سعيد بن يسار",
   "en": "Sa'eed bin Yassar Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "تابعي مدني من رواة الحديث",
+    "en": "A Madinan tabi'i and hadith narrator"
   },
   "story": {
-    "en": "The street carries the name of سعيد بن يسار. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم سعيد بن يسار، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "سعيد بن يسار الأنصاري، المدني ثم البصري، مولى ميمونة زوجة النبي محمد ﷺ، وقيل مولى شقران، من رواة الحديث، وتوفي سنة ١١٦ أو ١١٧ هـ.",
+    "en": "Sa'id ibn Yassar al Ansari, of Madinah and then Basrah, was a freedman of Maymunah, the wife of the Prophet Muhammad (peace be upon him); it is also said he was the freedman of Shuqran. He was a narrator of hadith and died in the year 116 or 117 AH."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — سعيد بن يسار الأنصاري",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%A8%D9%86%20%D9%8A%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A"
+    }
+  ]
 },
 {
   "id": "safwan-al-salami-street",
@@ -32140,18 +32270,23 @@ window.STREETS = [
   "id": "sahil-bin-al-handhalyeh-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع سهل بن الحنظلية",
   "en": "Sahil Bin Al Handhalyeh Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي أنصاري شهد بيعة الرضوان",
+    "en": "An Ansari companion at the Pledge of Ridwan"
   },
   "story": {
-    "en": "The street carries the name of سهل بن الحنظلية. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم سهل بن الحنظلية، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "سهل ابن الحنظلية الأنصاري، صحابي من الأنصار، شهد بيعة الرضوان، وروى الحديث النبوي، وشارك في الفتح الإسلامي للشام. وتختلف اللوحات في رسم النسب: «سهل ابن الحنظلية» في أبوظبي، و«سهل بن الحنظلية» في الشارقة.",
+    "en": "Sahl ibn al Hanthaliyah al Ansari, a companion from the Ansar, attended the Pledge of al Ridwan, narrated hadith, and took part in the Islamic conquest of the Levant. The plates differ in the spelling of the nasab: «Sahl Ibn Al Handhaliyah» in Abu Dhabi and «Sahl bin Al Handhaliyah» in Sharjah."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — سهل ابن الحنظلية الأنصاري",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%87%D9%84%20%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D8%AD%D9%86%D8%B8%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A"
+    }
+  ]
 },
 {
   "id": "sahil-bin-autayk-street",
@@ -32298,18 +32433,23 @@ window.STREETS = [
   "id": "saleh-bin-muslim-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع صالح بن مسلم",
   "en": "Saleh Bin Muslim Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "أخو القائد قتيبة بن مسلم الباهلي",
+    "en": "Brother of the commander Qutaybah ibn Muslim al Bahili"
   },
   "story": {
-    "en": "The street carries the name of صالح بن مسلم. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم صالح بن مسلم، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "صالح بن مسلم بن عمرو بن الحصين الباهلي، أخو القائد قتيبة بن مسلم، وأبوهما مسلم بن عمرو، وكنيته أبو صالح.",
+    "en": "Salih ibn Muslim ibn Amr ibn al Husayn al Bahili was the brother of the commander Qutaybah ibn Muslim; their father was Muslim ibn Amr, and his kunya was Abu Salih."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — صالح بن مسلم الباهلي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B5%D8%A7%D9%84%D8%AD%20%D8%A8%D9%86%20%D9%85%D8%B3%D9%84%D9%85%20%D8%A7%D9%84%D8%A8%D8%A7%D9%87%D9%84%D9%8A"
+    }
+  ]
 },
 {
   "id": "salem-bin-alowais-square",
@@ -32833,18 +32973,23 @@ window.STREETS = [
   "id": "sufyan-bin-mujeeb-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع سفيان بن مجيب",
   "en": "Sufyan Bin Mujeeb Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي أزدي من قادة الفتح الإسلامي",
+    "en": "An Azdi companion and a commander of the conquests"
   },
   "story": {
-    "en": "The street carries the name of سفيان بن مجيب. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم سفيان بن مجيب، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "سفيان بن مجيب الثمالي الأزدي، صحابي من الأزد، وأحد قادة الفتح الإسلامي في عهد عمر بن الخطاب وعثمان بن عفان.",
+    "en": "Sufyan ibn Mujib al Thumali al Azdi was a companion from the Azd tribe, and one of the commanders of the Islamic conquests in the time of Umar ibn al Khattab and Uthman ibn Affan."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — سفيان بن مجيب الأزدي",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%81%D9%8A%D8%A7%D9%86%20%D8%A8%D9%86%20%D9%85%D8%AC%D9%8A%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B2%D8%AF%D9%8A"
+    }
+  ]
 },
 {
   "id": "sufyan-bin-nasr-street",
@@ -33218,35 +33363,45 @@ window.STREETS = [
   "id": "yazeed-bin-amer-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع يزيد بن عامر",
   "en": "Yazeed Bin Amer Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي خزرجي شهد بدراً وأحداً",
+    "en": "A Khazraji companion at Badr and Uhud"
   },
   "story": {
-    "en": "The street carries the name of يزيد بن عامر. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم يزيد بن عامر، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "يزيد بن عامر بن حديدة، صحابي من الأنصار من بني سواد بن غنم، شهد بيعة العقبة الثانية، وشهد غزوتي بدر وأحد، وأخوه قطبة بن عامر بن حديدة.",
+    "en": "Yazeed ibn Amir ibn Hudaydah was a companion from the Ansar of Banu Suwad ibn Ghanam. He attended the Pledge of al Aqabah the Second and fought at the Battles of Badr and Uhud. His brother was Qutbah ibn Amir ibn Hudaydah."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — يزيد بن عامر بن حديدة",
+      "url": "https://ar.wikipedia.org/wiki/%D9%8A%D8%B2%D9%8A%D8%AF%20%D8%A8%D9%86%20%D8%B9%D8%A7%D9%85%D8%B1%20%D8%A8%D9%86%20%D8%AD%D8%AF%D9%8A%D8%AF%D8%A9"
+    }
+  ]
 },
 {
   "id": "yazeed-bin-qais-street",
   "emirate": "sharjah",
   "category": "person",
-  "origin": "unsourced",
+  "origin": "documented",
   "ar": "شارع يزيد بن قيس",
   "en": "Yazeed Bin Qais Street",
   "meaning": {
-    "en": "A person named on the street sign",
-    "ar": "شخص يحمل الشارع اسمه"
+    "ar": "صحابي أوسي شهد أحداً والمشاهد بعدها",
+    "en": "An Awsi companion at Uhud and the later expeditions"
   },
   "story": {
-    "en": "The street carries the name of يزيد بن قيس. No published biography was found, and the card claims nothing beyond the name.",
-    "ar": "يحمل الشارع اسم يزيد بن قيس، ولم يُعثر على ترجمة منشورة له، فلا تنسب البطاقة إليه أكثر من الاسم."
+    "ar": "يزيد بن قيس بن الخطيم الأوسي الأنصاري، صحابي من بني ظفر من الأوس، شهد غزوة أحد ثم المشاهد كلها بعدها، وبعد وفاة النبي محمد ﷺ شارك في الفتح الإسلامي لفارس، وقُتل يوم جسر أبي عبيد سنة ١٣ هـ.",
+    "en": "Yazeed ibn Qays ibn al Khatim al Aws al Ansari was a companion from Banu Dhafra of the Aws. He fought at the Battle of Uhud and then at all the later expeditions. After the death of the Prophet Muhammad (peace be upon him) he took part in the Islamic conquest of Persia, and he was killed on the day of the Bridge of Abu Ubayd in the year 13 AH."
   },
-  "refs": []
+  "refs": [
+    {
+      "label": "ويكيبيديا العربية — يزيد بن قيس بن الخطيم",
+      "url": "https://ar.wikipedia.org/wiki/%D9%8A%D8%B2%D9%8A%D8%AF%20%D8%A8%D9%86%20%D9%82%D9%8A%D8%B3%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D9%85"
+    }
+  ]
 },
 {
   "id": "yazeed-bin-zuray-h-street",
